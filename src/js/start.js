@@ -26,6 +26,7 @@
 import './vapi-common.js';
 import './vapi-background.js';
 import './vapi-background-ext.js';
+import './external-download-manager.js';
 
 // The following modules are loaded here until their content is better organized
 import './commands.js';

@@ -102,6 +102,8 @@ if ( vAPI.webextFlavor.soup.has('devbuild') ) {
 }
 
 const userSettingsDefault = {
+    externalDownloadManagerEnabled: false,
+    externalDownloadManagerApp: 'adm',
     advancedUserEnabled: false,
     alwaysDetachLogger: true,
     autoUpdate: true,

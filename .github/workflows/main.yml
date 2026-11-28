@@ -1,8 +1,9 @@
 name: uBO release
 
 on:
-  create:
-    branches: master
+  push:
+    tags:
+      - 'test-*'
 
 permissions:
   contents: read

@@ -105,7 +105,8 @@
     "webNavigation",
     "webRequest",
     "webRequestBlocking",
-    "<all_urls>"
+    "<all_urls>",
+    "downloads"
   ],
   "short_name": "uBlock₀",
   "storage": {
