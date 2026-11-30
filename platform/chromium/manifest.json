@@ -44,7 +44,8 @@
       "js": [
         "/js/vapi.js",
         "/js/vapi-client.js",
-        "/js/contentscript.js"
+        "/js/contentscript.js",
+        "/js/external-download-manager-content.js"
       ],
       "all_frames": true,
       "match_about_blank": true,
